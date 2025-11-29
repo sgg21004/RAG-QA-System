@@ -1,0 +1,3 @@
+{"query": "How do neural networks learn?", "expected_title": "Neural Networks Explained"}
+{"query": "What is a transformer?", "expected_title": "Transformers Architecture"}
+{"query": "What can large language models do?", "expected_title": "Large Language Models"}
